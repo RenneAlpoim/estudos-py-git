@@ -92,7 +92,7 @@ elif cobertura == "4":
     c_cobertura = 0
 else:
     print("Opção inválida!")
-
+    
 #conta TOTAL  
 c_total = (c_tipo + c_cobertura)
 
