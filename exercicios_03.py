@@ -22,5 +22,5 @@ while qte_entrada > 0:
     altura = float (altura)
     soma += altura
     qte_entrada -= 1
-    print(f"A soma total é de: {soma}")
+print(f"A soma total é de: {soma}")
 # %%
