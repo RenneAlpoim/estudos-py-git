@@ -24,3 +24,15 @@ while qte_entrada > 0:
     qte_entrada -= 1
 print(f"A soma total é de: {soma}")
 # %%
+## Faça um programa que receba uma quantidade indefinida de valores correspondentes a "saldo em conta", mas quando o usuário apertar "enter" sem digitar valor algum, o porgrama para de receber valores, exite a soma de todos os calores digitados anteriormente
+
+soma = 0
+
+while True:
+    valor = input("Entre com um valor: ")
+    if valor == "":
+        break
+    soma += float(valor)
+    
+print(f"Soma total é de: {soma}!")    
+# %%
