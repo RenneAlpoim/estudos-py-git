@@ -58,12 +58,10 @@ c_tipo = 0
 if tipo == "1":
     c_tipo = 1.00
   
-elif tipo == "2":
-   
+elif tipo == "2":   
     c_tipo = 2.50
        
-elif tipo == "3":
-    
+elif tipo == "3":    
     c_tipo = 4.00
 else:
     print ("Opção inválida!")
@@ -82,6 +80,7 @@ c_cobertura = 0
 
 if cobertura == "1":  
     c_cobertura = 1.50  
+    
 elif cobertura == "2":      
     c_cobertura = 1.00
     
@@ -98,5 +97,4 @@ c_total = (c_tipo + c_cobertura)
 
 print (f"Prontinho! Aqui está!")
 print (f"O total é de R${c_total:.2f}! Débito ou crédito?")        
-
 # %%
